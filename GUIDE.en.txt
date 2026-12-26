@@ -1,0 +1,13 @@
+Portable edition for Windows x64
+
+Extract the entire ZIP into a new folder. Keep _internal and ThirdParty beside UMBRION Image Studio.exe. Launch the EXE. Python is bundled.
+
+Start with copies of your images. Add PNG, JPEG or WebP files on the overview page. Choose a tool and a destination folder. Compare the preview at 100% before exporting. The difference view highlights pixel changes, not quality.
+
+Fit preserves the full image within the chosen bounds. Fill crops the edges to match the target. Exact size can stretch the image.
+
+Local FSRCNN upscaling runs on the CPU at 2x or 4x. Inspect fine details. Output is limited to 40 million pixels and 16,383 pixels per side. Use PNG or WebP for transparency.
+
+Review each name in the batch rename preview. Creating copies leaves originals in place. In-place renaming changes the original filenames. Back up first.
+
+To update, close the app and extract the next version separately. To remove, delete the program folder. Preferences and up to eight recent folders remain in your Windows profile. Clear folder history via the clock icon beside Browse.

@@ -1,0 +1,14 @@
+UMBRION Image Studio v0.7 Alpha · Windows x64
+Terms of free use · © 2026 UMBRION
+
+UMBRION is the pseudonym of the individual granting this license to the extent of their rights. Read these terms before installing or running the app. If you disagree, do not install or run it. Installing or running it after reading these terms indicates acceptance.
+
+You receive a worldwide, non-exclusive, royalty-free license for the duration of the exclusive rights in this version. You may download, install, run, store and back it up on any number of computers you are authorized to use, including for paid work and in organizations. No subscription or donation is required.
+
+UMBRION claims no rights in your input or output files through this license. You remain responsible for permissions relating to the material you process. You may publish reviews, screenshots and videos, including monetized tutorials, without implying endorsement.
+
+Share the official download link. Selling, mirroring, bundling, sublicensing or distributing modified copies of the proprietary application, or reusing its branding in other products, requires separate permission unless permitted by law.
+
+Third-party software and models retain their own licenses. See ThirdParty. Nothing here restricts rights under those licenses, including replacing or modifying LGPL libraries and reverse engineering for debugging such modifications. The proprietary application source is not included.
+
+This alpha may contain errors. Back up originals before batch operations. No updates or individual support are promised. Voluntary donations do not purchase future versions. Mandatory rights, warranties and liability under applicable law remain unaffected.
